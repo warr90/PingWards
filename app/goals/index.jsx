@@ -346,8 +346,8 @@ export default function ReminderTabs() {
         behavior="padding"
       >
         <AppHeader
-          title=""
-          showProfile={true}
+          title="My reminders"
+          showProfile={false}
           justifyContent="flex-start"
         />
 
